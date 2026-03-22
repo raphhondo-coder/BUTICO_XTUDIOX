@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BUTICO XTUDIOX — Digital Advertising Experts</title>
+  <meta name="description" content="We drive growth through Google Ads, social media, programmatic advertising & creative design. Book your free ad audit today.">
+  
+  <!-- Structured Data (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "BUTICO XTUDIOX",
+    "description": "Digital advertising agency specializing in Google Ads, social media, and programmatic advertising.",
+    "url": "https://buticoxtudiox.com",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "email": "buticokuntafayri@gmail.com"
+    }
+  }
+  </script>
+
+  <!-- Meta Pixel Base -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._bq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID'); // 🔥 REPLACE WITH YOUR PIXEL ID
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/>
+  </noscript>
+
+  <!-- CSS -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --black: #000000;
+      --indigo: #4F46E5;
+      --indigo-dark: #4338CA;
+      --gold: #D4AF37;
+      --gold-light: #E6C25D;
+      --off-white: #FAFAFA;
+      --light-bg: #F8F9FF;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--black);
+      background: #fff;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      width: min(90%, 1200px);
+      margin-inline: auto;
+      max-width: 100%;
+    }
+
+    section {
+      padding-block: 100px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(90deg, var(--black) 0%, var(--indigo) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      font-size: 1.25rem;
+      color: #555;
+      max-width: 650px;
+      margin: 0 auto 4rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 36px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-align: center;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 20px rgba(79, 70, 229, 0.25);
+    }
+
+    .btn-primary {
+      background: var(--indigo);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: var(--indigo-dark);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 25px rgba(79, 70, 229, 0.4);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--black);
+      box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-light);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 20px 5%;
+      background: transparent;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: white;
+      letter-spacing: -0.5px;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    /* Hero */
+    .hero-section {
+      width: 100%;
+      height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      background: linear-gradient(135deg, #000000, #4F46E5);
+      overflow: hidden;
+    }
+
+    #particles-js {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+
+    .hero-text {
+      position: relative;
+      text-align: center;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2.5rem 3rem;
+      border-radius: 24px;
+      max-width: 700px;
+      z-index: 3;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .hero-text h1 {
+      font-size: clamp(2.6rem, 6vw, 4rem);
+      font-weight: 800;
+      margin-bottom: 1.2rem;
+      line-height: 1.2;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .hero-text p {
+      font-size: 1.25rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background: white;
+      padding: 32px 24px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+      transition: all 0.4s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(79, 70, 229, 0.15);
+    }
+
+    .service-card h3 {
+      font-size: 1.4rem;
+      margin: 1.2rem 0 1rem;
+      color: var(--black);
+    }
+
+    .service-card p {
+      color: #555;
+      font-size: 1.05rem;
+    }
+
+    /* Results (New Section) */
+    .results {
+      background: var(--off-white);
+    }
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+      text-align: center;
+    }
+    .result-item h3 {
+      font-size: 2.5rem;
+      color: var(--indigo);
+      margin-bottom: 0.5rem;
+    }
+    .result-item p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    /* Case Studies */
+    .case-studies {
+      background: var(--off-white);
+    }
+
+    .case-item {
+      background: white;
+      border-radius: 18px;
+      padding: 30px;
+      margin-bottom: 24px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+    }
+    .case-video {
+      width: 100%;
+      border-radius: 12px;
+      margin-top: 1rem;
+    }
+
+    /* Testimonials */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .testimonial {
+      background: white;
+      padding: 32px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+      position: relative;
+    }
+
+    .testimonial::before {
+      content: '"';
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      font-size: 5rem;
+      font-family: Georgia, serif;
+      color: var(--gold);
+      opacity: 0.15;
+    }
+
+    /* Client Testimonial Specific Styles */
+    .client-name {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 1.3rem;
+      margin-top: 0.5rem;
+      display: block;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); /* Adds shadow */
+      animation: float 3s ease-in-out infinite; /* Adds floating effect */
+    }
+
+    .client-title {
+      color: #555;
+      font-size: 1rem;
+      margin-top: 0.25rem;
+      display: block;
+    }
+
+    .client-contact {
+      color: #555;
+      font-size: 0.9rem;
+      margin-top: 0.25rem;
+      display: block;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+
+    /* Contact */
+    .contact {
+      background: var(--black);
+      color: white;
+    }
+
+    .contact .section-title,
+    .contact .section-subtitle {
+      color: white;
+    }
+
+    .contact .section-title {
+      background: linear-gradient(90deg, white 0%, var(--gold) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .contact-form {
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .form-group {
+      margin-bottom: 22px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid #333;
+      background: #111;
+      color: white;
+      font-size: 1.05rem;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .form-group textarea {
+      min-height: 160px;
+      resize: vertical;
+    }
+
+    /* Footer */
+    footer {
+      background: #0a0a0a;
+      color: #aaa;
+      text-align: center;
+      padding: 40px 0 30px;
+      font-size: 1rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header { padding: 20px 5%; }
+      .hero-text { padding: 1.8rem 1.5rem; }
+      #particles-js { display: none; }
+      section { padding-block: 70px; }
+      .result-item h3 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">BUTICO <span>XTUDIOX</span></div>
+    <a href="#contact" class="btn btn-gold">Book Consultation</a>
+  </header>
+
+  <section class="hero-section">
+    <div id="particles-js"></div>
+    <div class="hero-text">
+      <h1>First you learn.<br>Then you remove the ‘L’.</h1>
+      <p>We turn data into profit through precision digital advertising.</p>
+      <a href="#contact" class="btn btn-gold">Get Your Free Ad Audit</a>
+    </div>
+  </section>
+
+  <section id="services" aria-label="Our Services">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-subtitle">End-to-end digital advertising solutions for businesses of all sizes.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Google Ads</h3>
+          <p>High-converting search, display, and YouTube campaigns powered by AI-driven optimization.</p>
+        </div>
+        <div class="service-card">
+          <h3>Social Media Ads</h3>
+          <p>Meta, TikTok, LinkedIn, and X campaigns tailored to your audience and goals.</p>
+        </div>
+        <div class="service-card">
+          <h3>Programmatic Advertising</h3>
+          <p>Real-time, data-driven ad buying across premium publishers and platforms.</p>
+        </div>
+        <div class="service-card">
+          <h3>Analytics & Tracking</h3>
+          <p>Granular insights, attribution modeling, and performance dashboards.</p>
+        </div>
+        <div class="service-card">
+          <h3>Creative Design</h3>
+          <p>Scroll-stopping visuals, video ads, and ad copy that converts.</p>
+        </div>
+        <div class="service-card">
+          <h3>Ad Packages</h3>
+          <p>Pre-built performance bundles for e-commerce, lead gen, and brand awareness.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- New: Results Section -->
+  <section id="results" class="results">
+    <div class="container">
+      <h2 class="section-title">Proven Results</h2>
+      <p class="section-subtitle">Numbers that speak for themselves.</p>
+      <div class="results-grid">
+        <div class="result-item">
+          <h3>$50M+</h3>
+          <p>Managed Ad Spend</p>
+        </div>
+        <div class="result-item">
+          <h3>500%+</h3>
+          <p>Avg. ROAS Increase</p>
+        </div>
+        <div class="result-item">
+          <h3>100+</h3>
+          <p>Campaigns Launched</p>
+        </div>
+        <div class="result-item">
+          <h3>98%</h3>
+          <p>Client Retention</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="case-studies" aria-label="Case Studies">
+    <div class="container">
+      <h2 class="section-title">Case Studies</h2>
+      <p class="section-subtitle">Real results. Real clients.</p>
+      <div class="case-item">
+        <h3>E-commerce Brand — ROAS 5.2x in 90 Days</h3>
+        <p>Launched automated Google & Meta campaigns with dynamic creative, reducing CPA by 38%.</p>
+        <!-- Placeholder Video - Replace with your video path -->
+        <video class="case-video" controls>
+          <source src="https://placehold.co/600x300.mp4?text=Case+Study+Video" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="case-item">
+        <h3>B2B SaaS — 217 Qualified Leads/Month</h3>
+        <p>LinkedIn + programmatic combo filled sales pipeline with high-intent decision-makers.</p>
+      </div>
+      <div class="case-item">
+        <h3>Local Service — 300% More Booking Calls</h3>
+        <p>Hyperlocal Google Ads + call tracking drove measurable offline conversions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" aria-label="Client Testimonials">
+    <div class="container">
+      <h2 class="section-title">Trusted By</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial">
+          <p>Butico Xtudiox is innovative and results-driven!</p>
+          <span class="client-name">Erica Sanyu</span>
+          <span class="client-title">Founder and Marketer</span>
+          <span class="client-contact">+256778887508</span>
+          <span class="client-contact">sanyuerica033@gmail.com</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-label="Contact Us">
+    <div class="container">
+      <h2 class="section-title">Ready to Scale?</h2>
+      <p class="section-subtitle">Book a free 30-minute consultation or request a custom ad package.</p>
+      <div class="contact-form">
+        <form id="leadForm" novalidate>
+          <div class="form-group">
+            <input type="text" name="name" placeholder="Your Name" required aria-label="Your Name">
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Your Email" required aria-label="Your Email">
+          </div>
+          <div class="form-group">
+            <input type="text" name="company" placeholder="Company / Website" aria-label="Company or Website">
+          </div>
+          <div class="form-group">
+            <textarea name="message" placeholder="Tell us your goals..." aria-label="Your Goals"></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold">Send & Book Call</button>
+        </form>
+        <p style="margin-top:24px; font-size:1.05rem;">
+          Prefer to book directly? 
+          <a href="https://calendly.com/yourname" target="_blank" rel="noopener" style="color:#D4AF37; text-decoration:underline;">
+            Schedule on Calendly
+          </a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 BUTICO XTUDIOX. All rights reserved.</p>
+      <p>First you learn. Then you remove the ‘L’.</p>
+      <p>C.E.O: First'Learn"Earnthen</p>
+      <p>Location: Remote</p>
+      <p>Contacts: buticokuntafayri@gmail.com | raphhondo@gmail.com | 0758147649 | 0777334363</p>
+    </div>
+  </footer>
+
+  <!-- Scripts (deferred for performance) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.innerWidth > 768) {
+        tsParticles.load("particles-js", {
+          fpsLimit: 60,
+          particles: {
+            number: { value: 40, density: { enable: true, area: 800 } },
+            color: { value: ["#D4AF37", "#4F46E5", "#FFFFFF"] },
+            opacity: { value: { min: 0.1, max: 0.4 } },
+            size: { value: { min: 1, max: 4 } },
+            move: { enable: true, speed: 0.8, random: true },
+            links: { enable: true, distance: 120, color: "#4F46E5", opacity: 0.12, width: 0.6 }
+          },
+          interactivity: {
+            detectsOn: "canvas",
+            events: { onHover: { enable: true, mode: "repulse" } }
+          }
+        });
+      }
+
+      const hero = document.querySelector('.hero-section');
+      gsap.to(hero, {
+        background: "linear-gradient(160deg, #000000, #4F46E5)",
+        scrollTrigger: { trigger: hero, start: "top top", end: "+=300", scrub: 1 }
+      });
+
+      gsap.from(".hero-text h1", { opacity: 0, y: 30, duration: 1.2 });
+      gsap.from(".hero-text p, .hero-text .btn", { opacity: 0, y: 20, duration: 1, delay: 0.3, stagger: 0.15 });
+
+      gsap.utils.toArray(".service-card").forEach((card, i) => {
+        gsap.from(card, {
+          scrollTrigger: { trigger: ".services-grid", start: "top 85%" },
+          opacity: 0, y: 30, duration: 0.6, delay: i * 0.1
+        });
+      });
+
+      // Animate new sections
+      gsap.utils.toArray(".result-item").forEach((item, i) => {
+        gsap.from(item, {
+          scrollTrigger: { trigger: ".results", start: "top 90%" },
+          opacity: 0, y: 20, duration: 0.6, delay: i * 0.1
+        });
+      });
+
+      const animate = (selector, delay = 0) => {
+        gsap.utils.toArray(selector).forEach(el => {
+          gsap.from(el, {
+            scrollTrigger: { trigger: el, start: "top 90%" },
+            opacity: 0, y: 40, duration: 0.8, delay
+          });
+        });
+      };
+      animate(".case-item", 0.2);
+      animate(".testimonial", 0.1);
+      animate(".contact-form", 0.3);
+
+      document.getElementById('leadForm')?.addEventListener('submit', function(e) {
+        e.preventDefault();
+        if (typeof fbq !== 'undefined') fbq('track', 'Lead');
+        alert('Thank you! We’ll contact you shortly.');
+      });
+    });
+  </script>
+</body>
+</html># This workflow will build and push a node.js application to an Azure Web App when a commit is pushed to your default branch.
+#
+# This workflow assumes you have already created the target Azure App Service web app.
+# For instructions see https://docs.microsoft.com/en-us/azure/app-service/quickstart-nodejs?tabs=linux&pivots=development-environment-cli
+#
+# To configure this workflow:
+#
+# 1. Download the Publish Profile for your Azure Web App. You can download this file from the Overview page of your Web App in the Azure Portal.
+#    For more information: https://docs.microsoft.com/en-us/azure/app-service/deploy-github-actions?tabs=applevel#generate-deployment-credentials
+#
+# 2. Create a secret in your repository named AZURE_WEBAPP_PUBLISH_PROFILE, paste the publish profile contents as the value of the secret.
+#    For instructions on obtaining the publish profile see: https://docs.microsoft.com/azure/app-service/deploy-github-actions#configure-the-github-secret
+#
+# 3. Change the value for the AZURE_WEBAPP_NAME. Optionally, change the AZURE_WEBAPP_PACKAGE_PATH and NODE_VERSION environment variables below.
+#
+# For more information on GitHub Actions for Azure: https://github.com/Azure/Actions
+# For more information on the Azure Web Apps Deploy action: https://github.com/Azure/webapps-deploy
+# For more samples to get started with GitHub Action workflows to deploy to Azure: https://github.com/Azure/actions-workflow-samples
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+env:
+  AZURE_WEBAPP_NAME: your-app-name    # set this to your application's name
+  AZURE_WEBAPP_PACKAGE_PATH: '.'      # set this to the path to your web app project, defaults to the repository root
+  NODE_VERSION: '20.x'                # set this to the node version to use
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: ${{ env.NODE_VERSION }}
+        cache: 'npm'
+
+    - name: npm install, build, and test
+      run: |
+        npm install
+        npm run build --if-present
+        npm run test --if-present
+
+    - name: Upload artifact for deployment job
+      uses: actions/upload-artifact@v4
+      with:
+        name: node-app
+        path: .
+
+  deploy:
+    permissions:
+      contents: none
+    runs-on: ubuntu-latest
+    needs: build
+    environment:
+      name: 'Development'
+      url: ${{ steps.deploy-to-webapp.outputs.webapp-url }}
+
+    steps:
+    - name: Download artifact from build job
+      uses: actions/download-artifact@v4
+      with:
+        name: node-app
+
+    - name: 'Deploy to Azure WebApp'
+      id: deploy-to-webapp
+      uses: azure/webapps-deploy@v2
+      with:
+        app-name: ${{ env.AZURE_WEBAPP_NAME }}
+        publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
+        package: ${{ env.AZURE_WEBAPP_PACKAGE_PATH }}
